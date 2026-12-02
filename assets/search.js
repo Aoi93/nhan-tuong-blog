@@ -5,7 +5,10 @@ const POSTS = [
   { url: "bai-viet/tinh.html", title: "Tinh: gốc rễ của sinh mệnh và cách nó hiện lên ở tướng mạo", tag: "Tinh", desc: "Tinh qua da, tóc, răng, xương và sức bền." },
   { url: "bai-viet/than.html", title: "Thần: đôi mắt, thần sắc và tinh thần nội thủ", tag: "Thần", desc: "Đọc thần qua ánh mắt, giọng nói và dáng điệu." },
   { url: "bai-viet/khi.html", title: "Khí: tụ thì sống, tán thì chết và khí sắc trên gương mặt", tag: "Khí", desc: "Khí theo Trang Tử, Đạo Đức Kinh và Nội Kinh." },
-  { url: "bai-viet/duong-sinh-tinh-than-khi.html", title: "Dưỡng Tinh – Thần – Khí: góc nhìn từ Đạo gia", tag: "Dưỡng sinh", desc: "Vô vi, thanh tĩnh, điều tức trong đời sống hằng ngày." }
+  { url: "bai-viet/duong-sinh-tinh-than-khi.html", title: "Dưỡng Tinh – Thần – Khí: góc nhìn từ Đạo gia", tag: "Dưỡng sinh", desc: "Vô vi, thanh tĩnh, điều tức trong đời sống hằng ngày." },
+  { url: "bai-viet/sinh-hoat-duong-sinh.html", title: "Sinh hoạt hằng ngày để dưỡng Tinh – Thần – Khí", tag: "Dưỡng sinh", desc: "Giờ giấc, bốn mùa và cảm xúc theo Hoàng Đế Nội Kinh." },
+  { url: "bai-viet/tap-luyen-duong-sinh.html", title: "Tập luyện dưỡng sinh: điều tức, đạo dẫn và vận động nhẹ", tag: "Dưỡng sinh", desc: "Thở bụng, Bát đoạn cẩm, Ngũ cầm hí, thái cực quyền." },
+  { url: "bai-viet/thuc-pham-duong-sinh.html", title: "Thực phẩm dưỡng Tinh – Thần – Khí theo y học cổ truyền", tag: "Dưỡng sinh", desc: "Thực phẩm bổ tinh, ích khí, an thần và lưu ý khi dùng." }
 ];
 
 // Bỏ dấu tiếng Việt và chuyển về chữ thường để "khi" khớp "khí".
